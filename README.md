@@ -1,15 +1,15 @@
 <!-- Mrinal Kanth Padhi · Senior Full-Stack Developer · API Engineer · ERP & SaaS -->
 <div align="center">
 
-<a href="https://mrinal-devfolio.vercel.app/"><img width="100%" src="assets/banner.svg" alt="Mrinal Kanth Padhi — Senior Full-Stack Developer, API Engineer, ERP and SaaS Developer" /></a>
+<a href="https://www.insoftsolution.com/mrinal/"><img width="100%" src="assets/banner.svg" alt="Mrinal Kanth Padhi — Senior Full-Stack Developer, API Engineer, ERP and SaaS Developer" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mrinal_Kanth-3326D8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=15122E)](https://www.linkedin.com/in/mrinal-kanth)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-FFAA00?style=for-the-badge&labelColor=15122E)](https://mrinal-devfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-FFAA00?style=for-the-badge&labelColor=15122E)](https://www.insoftsolution.com/mrinal/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40minal__kanth-3326D8?style=for-the-badge&logo=instagram&logoColor=white&labelColor=15122E)](https://www.instagram.com/minal_kanth/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40minal__kanth-FFAA00?style=for-the-badge&logo=youtube&logoColor=white&labelColor=15122E)](https://www.youtube.com/@minal_kanth)
 [![Email](https://img.shields.io/badge/Email-minalkanth.9%40gmail.com-15122E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3326D8)](mailto:minalkanth.9@gmail.com)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&pause=900&duration=2800&color=3326D8&center=true&vCenter=true&width=1100&height=64&lines=Senior+Full-Stack+Developer;Laravel+%7C+React+%7C+Node.js+%7C+PHP;API+Engineer+%C2%B7+ERP+%26+SaaS;Logistics+%7C+Compliance+%7C+REST+APIs;I+build+the+backend+logic+serious+businesses+run+on)](https://mrinal-devfolio.vercel.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&pause=900&duration=2800&color=3326D8&center=true&vCenter=true&width=1100&height=64&lines=Senior+Full-Stack+Developer;Laravel+%7C+React+%7C+Node.js+%7C+PHP;API+Engineer+%C2%B7+ERP+%26+SaaS;Logistics+%7C+Compliance+%7C+REST+APIs;I+build+the+backend+logic+serious+businesses+run+on)](https://www.insoftsolution.com/mrinal/)
 
 **📍 Assam, India · 💼 Senior Full-Stack Developer at InSoft Solution · 🧑‍💻 4+ Years · 🌐 Remote across India**
 
@@ -35,7 +35,7 @@ I am a **Senior Full-Stack Developer and API Engineer** with **4+ years** of exp
 - 💬 **Ask me about:** Laravel · React · Node.js · PHP · MySQL · REST APIs · ERP · SaaS · SEO/AEO/GEO
 - 🎯 **Interests:** Building in public · growth engineering (SEO/AEO/GEO) · system design · developer content
 - 🗣️ **Languages:** English · Hindi · Assamese · Odia
-- 📫 **Reach me:** [minalkanth.9@gmail.com](mailto:minalkanth.9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mrinal-kanth) · [Portfolio](https://mrinal-devfolio.vercel.app/)
+- 📫 **Reach me:** [minalkanth.9@gmail.com](mailto:minalkanth.9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mrinal-kanth) · [Portfolio](https://www.insoftsolution.com/mrinal/)
 
 <div align="center"><img width="100%" src="assets/divider.svg" alt="" /></div>
 
@@ -170,7 +170,7 @@ A task, team and business management platform that also provides websites for sm
 
 **Open to senior full-stack roles, API / ERP / SaaS projects and collaborations where craft and consistency matter.**
 
-[Portfolio](https://mrinal-devfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mrinal-kanth) · [Instagram](https://www.instagram.com/minal_kanth/) · [YouTube](https://www.youtube.com/@minal_kanth) · [Taskvel](https://taskvel.com) · [Email](mailto:minalkanth.9@gmail.com)
+[Portfolio](https://www.insoftsolution.com/mrinal/) · [LinkedIn](https://www.linkedin.com/in/mrinal-kanth) · [Instagram](https://www.instagram.com/minal_kanth/) · [YouTube](https://www.youtube.com/@minal_kanth) · [Taskvel](https://taskvel.com) · [Email](mailto:minalkanth.9@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3326D8,55:15122E,100:FFAA00&height=110&section=footer&animation=fadeIn" alt="" />
 
