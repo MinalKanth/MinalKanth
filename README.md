@@ -39,6 +39,8 @@ I am a **Senior Full-Stack Developer and API Engineer** with **4+ years** of exp
 
 <div align="center"><img width="100%" src="assets/divider.svg" alt="" /></div>
 
+<div align="center"><img width="100%" src="assets/skills-panel.svg" alt="Core expertise — Laravel, React, ERP, SaaS, SEO and QA" /></div>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -78,6 +80,8 @@ I am a **Senior Full-Stack Developer and API Engineer** with **4+ years** of exp
 </div>
 
 <div align="center"><img width="100%" src="assets/divider.svg" alt="" /></div>
+
+<div align="center"><img width="100%" src="assets/projects-panel.svg" alt="Featured work — Biome, Karjo, Elmo and Taskvel" /></div>
 
 ## 🚀 Featured Projects
 
