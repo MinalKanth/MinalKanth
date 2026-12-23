@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Mrinal Kanth Padhi — Senior Full-Stack Developer">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#3326D8" opacity="0.16"/></pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3326D8"/><stop offset="1" stop-color="#15122E"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="#FFF6DC"/>
+  <rect width="1200" height="360" fill="url(#dots)"/>
+  <!-- speed lines -->
+  <g stroke="#19C7E8" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <line x1="40" y1="52" x2="210" y2="52"/><line x1="28" y1="82" x2="150" y2="82"/><line x1="980" y1="308" x2="1160" y2="308"/><line x1="1030" y1="332" x2="1172" y2="332"/>
+  </g>
+  <!-- code window card -->
+  <g transform="rotate(-3 210 190)">
+    <rect x="66" y="92" width="300" height="205" rx="18" fill="#15122E"/>
+    <rect x="54" y="80" width="300" height="205" rx="18" fill="#FFFFFF" stroke="#15122E" stroke-width="5"/>
+    <rect x="54" y="80" width="300" height="42" rx="18" fill="url(#panel)"/>
+    <circle cx="82" cy="101" r="8" fill="#FFAA00"/><circle cx="108" cy="101" r="8" fill="#19C7E8"/><circle cx="134" cy="101" r="8" fill="#FFF6DC"/>
+    <text x="160" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#FFF6DC">senior-dev.php</text>
+    <text x="78" y="156" font-family="monospace" font-size="17" fill="#3326D8">&lt;?php</text>
+    <text x="78" y="186" font-family="monospace" font-size="16" fill="#15122E">$dev = new SeniorDeveloper(</text>
+    <text x="98" y="214" font-family="monospace" font-size="16" fill="#15122E">stack: ['Laravel','React'],</text>
+    <text x="98" y="242" font-family="monospace" font-size="16" fill="#15122E">focus: 'ERP · SaaS · APIs'</text>
+    <text x="78" y="270" font-family="monospace" font-size="16" fill="#15122E">);</text>
+  </g>
+  <!-- main panel -->
+  <rect x="412" y="58" width="724" height="244" rx="24" fill="#15122E"/>
+  <rect x="400" y="46" width="724" height="244" rx="24" fill="#FFFFFF" stroke="#15122E" stroke-width="5"/>
+  <g transform="rotate(-2 560 82)">
+    <rect x="430" y="64" width="330" height="36" rx="18" fill="#FFAA00" stroke="#15122E" stroke-width="3"/>
+    <text x="595" y="88" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="900" letter-spacing="1.5" fill="#15122E">SENIOR FULL-STACK DEVELOPER</text>
+  </g>
+  <text x="430" y="158" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="900" fill="#15122E">Mrinal Kanth Padhi</text>
+  <text x="432" y="196" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#3326D8">API Engineer · ERP &amp; SaaS Developer</text>
+  <text x="432" y="230" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#3A365E">Laravel · React · Node.js · PHP · MySQL · REST APIs</text>
+  <rect x="430" y="248" width="520" height="28" rx="14" fill="#3326D8"/>
+  <text x="690" y="268" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" letter-spacing="1" fill="#FFF6DC">LOGISTICS · COMPLIANCE · SAAS · REST APIS</text>
+  <!-- burst -->
+  <g transform="translate(1088 66) rotate(12)">
+    <polygon points="0,-42 11,-16 38,-26 22,-4 44,8 18,14 26,40 4,24 -14,42 -16,15 -42,20 -26,0 -44,-14 -18,-16 -24,-40 -6,-22" fill="#19C7E8" stroke="#15122E" stroke-width="3"/>
+    <text y="6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="900" fill="#15122E">4+ YRS</text>
+  </g>
+</svg>
