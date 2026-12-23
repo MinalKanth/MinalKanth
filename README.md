@@ -111,6 +111,14 @@ A task, team and business management platform that also provides websites for sm
 - **Individual:** personal tasks, Pomodoro focus timer, calendar, Taskie AI assistant
 - **Small-business websites:** mobile-friendly sites for bakeries, resorts, NGOs, cleaning, industry and aquarium businesses, with SEO, AEO (FAQ + structured data) and GEO (Schema.org + llms.txt)
 
+#### 🌌 The Taskvel Universe — free for everyone
+
+| | Explore | What you get |
+|---|---|---|
+| 🛠️ | **[Taskvel Tools](https://taskvel.com/tools)** | Free browser tools — no sign-up, no watermark, files stay private in your browser: PDF & image tools, GST invoice generator, EMI & SIP calculators, QR generator, OCR and SEO utilities |
+| 🎮 | **[Taskvel Games](https://taskvel.com/games)** | **191 free HTML5 games** across **14 categories** — play instantly in the browser, **0 downloads** |
+| 🎟️ | **[Taskvel Events](https://taskvel.com/events)** | Assam & Northeast India festivals, concerts and expos — **216 events** across **125 locations**, submit your own event, earn points and climb the community Hall of Fame |
+
 ### 📦 Additional Projects
 
 - **Herbio** — eCommerce store on WooCommerce
